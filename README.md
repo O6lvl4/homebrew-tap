@@ -21,6 +21,7 @@ brew install O6lvl4/tap/gv
 |--------|-------------|--------|
 | [gv](Formula/gv.rb) | Go version & toolchain manager. uv-grade speed. | [O6lvl4/gv](https://github.com/O6lvl4/gv) |
 | [codopsy](Formula/codopsy.rb) | AST-level code quality analyzer for 34 languages. | [O6lvl4/codopsy](https://github.com/O6lvl4/codopsy) |
+| [wyvec](Formula/wyvec.rb) | Compiler for Wyve, a small language whose performance contracts are proven. | [O6lvl4/wyve](https://github.com/O6lvl4/wyve) |
 
 ## Updating formulae
 
