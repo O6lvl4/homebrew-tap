@@ -1,24 +1,24 @@
 class Codopsy < Formula
   desc "AST-level code quality analyzer for 35 languages with 182 lint rules"
   homepage "https://github.com/O6lvl4/codopsy"
-  version "2.4.0"
+  version "2.4.1"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/O6lvl4/codopsy/releases/download/v2.4.0/codopsy-aarch64-apple-darwin.tar.gz"
-      sha256 "b2225fbf1627dc444b565e1e67946da1755383b2c394431a2d2f993f7ede57ea"
+      url "https://github.com/O6lvl4/codopsy/releases/download/v2.4.1/codopsy-aarch64-apple-darwin.tar.gz"
+      sha256 "6152f71424c8e8e21fe558bd9933dbfcae86caf64b7ed7b02257fd76a4f21b81"
     end
     on_intel do
-      url "https://github.com/O6lvl4/codopsy/releases/download/v2.4.0/codopsy-x86_64-apple-darwin.tar.gz"
-      sha256 "16d988d45c29cd6bd1c9ad8b559d0bdfbaa02e4e24f03f154ed7f5c67aeed7f2"
+      url "https://github.com/O6lvl4/codopsy/releases/download/v2.4.1/codopsy-x86_64-apple-darwin.tar.gz"
+      sha256 "3d2396fb00dc2e67134e3b1f43badd2994a7bd9045087c66b0a51c1c128d9e04"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/O6lvl4/codopsy/releases/download/v2.4.0/codopsy-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "e8f6940c0c2bd3d6ac91d1303b5155451886e38f6fbb5f489762c3fe5b70bb37"
+      url "https://github.com/O6lvl4/codopsy/releases/download/v2.4.1/codopsy-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "f61eb9cd5a1304646ffa4a3c9c9339a4910b42054cb25b579b0cdc34f1eb2acd"
     end
   end
 
